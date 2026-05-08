@@ -6,7 +6,6 @@ namespace RPG_Battle_Lab4
 {
     public abstract class Character { public abstract string GetName(); }
     public class Knight : Character { public override string GetName() => "Лицар"; }
-    public class Mage : Character { public override string GetName() => "Маг"; }
     public class Thief : Character { public override string GetName() => "Злодій"; }
 
     public abstract class CharacterFactory { public abstract Character Create(); }
@@ -113,3 +112,4 @@ namespace RPG_Battle_Lab4
         }
     }
 }
+////Лабораторна №5 виконана
